@@ -1,0 +1,18 @@
+0000000000000000000000000000000000000000 be692a3d86fd7a5f10200d242572774f049ba715 ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514872 +0500	commit (initial): Initial project structure
+be692a3d86fd7a5f10200d242572774f049ba715 3daa88193232494cebc3c3da214ea164072cecc9 ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514872 +0500	commit: Add website pages
+3daa88193232494cebc3c3da214ea164072cecc9 1f012972447dd2d1c7699467c45526272ab53d5c ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Add styles and images
+1f012972447dd2d1c7699467c45526272ab53d5c ee99b8cfb4ccacab3bfc70e622dcd597c3f4c679 ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Fix resource paths
+ee99b8cfb4ccacab3bfc70e622dcd597c3f4c679 edfd4c2ead78b178343dc633e83aa191ecb2d1ea ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Prepare project for deployment
+edfd4c2ead78b178343dc633e83aa191ecb2d1ea 6d0cf8fa28c4af4d563312cc7cb3e390b9b0107b ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Refine homepage gallery heading
+6d0cf8fa28c4af4d563312cc7cb3e390b9b0107b 9562fd5bd6f170f2daa0c7e5e43577ce7b209128 ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Simulate broken image path
+9562fd5bd6f170f2daa0c7e5e43577ce7b209128 7b5a134f7763883b1ae6df9be58d73dd24088539 ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Restore valid image path
+7b5a134f7763883b1ae6df9be58d73dd24088539 61a20b257e8b62c7b37992608212dd359ea400fa ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Simulate broken internal link
+61a20b257e8b62c7b37992608212dd359ea400fa 4e3ab4a7deb6e043886e1a1c61bcfa4604ef46f4 ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Restore valid internal link
+4e3ab4a7deb6e043886e1a1c61bcfa4604ef46f4 1f2a01b612bd34133d3b2a32176366ee097053ca ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Simulate invalid Open Graph image
+1f2a01b612bd34133d3b2a32176366ee097053ca 0743f045ae7d390ac65ae096e777b3851fc1de2b ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Restore correct Open Graph image
+0743f045ae7d390ac65ae096e777b3851fc1de2b 04681e081131cad46343f22e127cb123eb0fdd15 ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Update homepage title
+04681e081131cad46343f22e127cb123eb0fdd15 d7246dd53f25a80fc3fe652ba05959df55632be0 ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Update website description
+d7246dd53f25a80fc3fe652ba05959df55632be0 e6fd0a82a1b4c9564d2349e31e636d960b7d10d1 ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Replace main Open Graph preview
+e6fd0a82a1b4c9564d2349e31e636d960b7d10d1 5531ffc04e0a66637b755430c9b7fb9790189602 ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Improve featured gallery styling
+5531ffc04e0a66637b755430c9b7fb9790189602 72411e2d737f04ed31038d8fd2a7ac27b5e5aa57 ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514874 +0500	commit: Add lore page and navigation
+72411e2d737f04ed31038d8fd2a7ac27b5e5aa57 bf91c6a070d319db8dccc357490d429ed430d34d ZavetPopuski <zavetpopuski@users.noreply.github.com> 1798514920 +0500	commit (amend): Add lore page and navigation

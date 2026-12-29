@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анкета кандидата — Завет STALCRAFT: X</title>
+    <meta name="description" content="Демонстрационная анкета кандидата в Завет из STALCRAFT: X с проверкой полей, выбором игрового отряда, позывного и предпочтительных активностей.">
+    <meta name="keywords" content="STALCRAFT X, Завет, Зона отчуждения, группировка, сталкер, братство, галерея, снаряжение, анкета, фан-сайт">
+    <meta name="author" content="ZavetPopuski">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#121016">
+    <meta property="og:title" content="Анкета кандидата — Завет STALCRAFT: X">
+    <meta property="og:description" content="Демонстрационная анкета кандидата в Завет из STALCRAFT: X с проверкой полей, выбором игрового отряда, позывного и предпочтительных активностей.">
+    <meta property="og:image" content="https://takyskigul-creator.github.io/ZavetPopuski/images/preview_form.jpg">
+    <meta property="og:url" content="https://takyskigul-creator.github.io/ZavetPopuski/form.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Завет — STALCRAFT: X">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Боец Завета и надпись «Вступление»">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Анкета кандидата — Завет STALCRAFT: X">
+    <meta name="twitter:description" content="Демонстрационная анкета кандидата в Завет из STALCRAFT: X с проверкой полей, выбором игрового отряда, позывного и предпочтительных активностей.">
+    <meta name="twitter:image" content="https://takyskigul-creator.github.io/ZavetPopuski/images/preview_form.jpg">
+    <meta name="twitter:image:alt" content="Боец Завета и надпись «Вступление»">
+    <link rel="canonical" href="https://takyskigul-creator.github.io/ZavetPopuski/form.html">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/webp" href="images/optimized/800/01_zavet_emblem_800.webp">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo"><img src="images/optimized/800/01_zavet_emblem_800.webp" alt="" width="40" height="40">ЗАВЕТ // STALCRAFT</a>
+        <nav aria-label="Основные разделы">
+            <a href="index.html">Главная</a>
+            <a href="about.html">О проекте</a>
+            <a href="gallery.html">Галерея</a>
+            <a href="contacts.html">Контакты</a>
+            <a href="form.html" aria-current="page">Вступить</a>
+            <a href="lore/history.html">История</a>
+        </nav>
+    </header>
+    <main class="container">
+        <h1>Регистрация и анкета кандидата</h1>
+        <p>Учебная форма: данные не отправляются. Не вводите реальные пароли и личные контакты.</p>
+
+        <section class="form-section">
+            <form id="registration" novalidate>
+                <fieldset>
+                    <legend>1. Личные данные</legend>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="lastName">Фамилия *</label>
+                            <input type="text" id="lastName" name="lastName" required minlength="2" maxlength="40">
+                            <span class="error-msg" id="err-lastName"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="firstName">Имя *</label>
+                            <input type="text" id="firstName" name="firstName" required minlength="2" maxlength="40">
+                            <span class="error-msg" id="err-firstName"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="birthDate">Дата рождения *</label>
+                            <input type="date" id="birthDate" name="birthDate" required>
+                            <span class="error-msg" id="err-birthDate"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="country">Страна проживания *</label>
+                            <select id="country" name="country" required>
+                                <option value="">-- Выберите страну --</option>
+                                <option value="KZ">Казахстан</option>
+                                <option value="RU">Россия</option>
+                                <option value="BY">Беларусь</option>
+                                <option value="OTHER">Другая</option>
+                            </select>
+                            <span class="error-msg" id="err-country"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="city">Город *</label>
+                            <input type="text" id="city" name="city" required minlength="2" maxlength="50">
+                            <span class="error-msg" id="err-city"></span>
+                        </div>
+                        <div class="form-group">
+                            <label>Предпочитаемое обращение</label>
+                            <div class="inline-options">
+                                <label><input type="radio" name="gender" value="brother" checked><span>Брат</span></label>
+                                <label><input type="radio" name="gender" value="sister"><span>Сестра</span></label>
+                                <label><input type="radio" name="gender" value="stalker"><span>Сталкер</span></label>
+                            </div>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Контактная информация</legend>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="email">Электронная почта *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-msg" id="err-email"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Номер телефона *</label>
+                            <input type="tel" id="phone" name="phone" required pattern="\+?[0-9\s\-\(\)]{10,16}">
+                            <span class="error-msg" id="err-phone"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="profileUrl">Ссылка на профиль (Steam/Discord)</label>
+                            <input type="url" id="profileUrl" name="profileUrl">
+                        </div>
+                        <div class="form-group">
+                            <label for="avatar">Скриншот снаряжения (файл)</label>
+                            <input type="file" id="avatar" name="avatar" accept="image/*">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. Данные учётной записи</legend>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="password">Пароль *</label>
+                            <input type="password" id="password" name="password" required minlength="8">
+                            <span class="error-msg" id="err-password"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmPassword">Повтор пароля *</label>
+                            <input type="password" id="confirmPassword" name="confirmPassword" required minlength="8">
+                            <span class="error-msg" id="err-confirmPassword"></span>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>4. Тематическая анкета (Завет)</legend>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="nickname">Игровой позывной *</label>
+                            <input type="text" id="nickname" name="nickname" required minlength="3" maxlength="25">
+                            <span class="error-msg" id="err-nickname"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="hours">Часов в STALCRAFT: X *</label>
+                            <input type="number" id="hours" name="hours" required min="1" max="20000">
+                            <span class="error-msg" id="err-hours"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="server">Сервер</label>
+                            <input type="text" id="server" name="server">
+                        </div>
+                        <div class="form-group">
+                            <label for="category">Желаемый отряд *</label>
+                            <select id="category" name="category" required>
+                                <option value="">-- Выберите отряд --</option>
+                                <option value="Штурмовик">Штурмовик (КВ / Захваты)</option>
+                                <option value="Исследователь">Исследователь (Фарм / Лиманск)</option>
+                                <option value="Инквизитор">Инквизитор (Засады / Затон)</option>
+                            </select>
+                            <span class="error-msg" id="err-category"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="mentor">Ключевой персонаж лора *</label>
+                            <select id="mentor" name="mentor" required>
+                                <option value="">-- Выберите персонажа --</option>
+                                <option value="Блаженный">Блаженный</option>
+                                <option value="Митрополит">Митрополит</option>
+                                <option value="Морг">Морг</option>
+                            </select>
+                            <span class="error-msg" id="err-mentor"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="gearScore">Уровень снаряжения</label>
+                            <input type="text" id="gearScore" name="gearScore">
+                        </div>
+                        <div class="form-group full-width">
+                            <label>Предпочитаемые активности</label>
+                            <div class="inline-options">
+                                <label><input type="checkbox" name="act" value="cw"><span>Клан-вары</span></label>
+                                <label><input type="checkbox" name="act" value="limansk"><span>Лиманск</span></label>
+                                <label><input type="checkbox" name="act" value="zaton"><span>Затон</span></label>
+                                <label><input type="checkbox" name="act" value="arts"><span>Охота за артефактами</span></label>
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="comment">Почему вы выбираете путь Завета?</label>
+                            <textarea id="comment" name="comment"></textarea>
+                        </div>
+                        <div class="form-group full-width">
+                            <label class="inline-options">
+                                <input type="checkbox" id="agree" name="agree" required>
+                                <span>Я согласен с правилами сайта и кодексом Завета *</span>
+                            </label>
+                            <span class="error-msg" id="err-agree"></span>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="btn">Отправить заявку</button>
+            </form>
+
+            <div id="successBox" class="success-box" role="status" aria-live="polite">
+                <h2>Анкета заполнена</h2>
+                <p><strong>Кандидат:</strong> <span id="resName"></span></p>
+                <p><strong>Email:</strong> <span id="resEmail"></span></p>
+                <p><strong>Отряд:</strong> <span id="resCategory"></span></p>
+                <a href="index.html" class="btn">Вернуться на главную</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 «Завет» — фанатский учебный проект по STALCRAFT: X.</p>
+    </footer>
+</body>
+</html>

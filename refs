@@ -1,0 +1,14 @@
+bf91c6a070d319db8dccc357490d429ed430d34d	refs/heads/main
+bf91c6a070d319db8dccc357490d429ed430d34d	refs/tags/final-publish
+6d0cf8fa28c4af4d563312cc7cb3e390b9b0107b	refs/tags/initial-publish
+9562fd5bd6f170f2daa0c7e5e43577ce7b209128	refs/tags/lab-a-broken
+7b5a134f7763883b1ae6df9be58d73dd24088539	refs/tags/lab-a-fixed
+61a20b257e8b62c7b37992608212dd359ea400fa	refs/tags/lab-b-broken
+4e3ab4a7deb6e043886e1a1c61bcfa4604ef46f4	refs/tags/lab-b-fixed
+1f2a01b612bd34133d3b2a32176366ee097053ca	refs/tags/lab-c-broken
+0743f045ae7d390ac65ae096e777b3851fc1de2b	refs/tags/lab-c-fixed
+04681e081131cad46343f22e127cb123eb0fdd15	refs/tags/update-1
+d7246dd53f25a80fc3fe652ba05959df55632be0	refs/tags/update-2
+e6fd0a82a1b4c9564d2349e31e636d960b7d10d1	refs/tags/update-3
+5531ffc04e0a66637b755430c9b7fb9790189602	refs/tags/update-4
+bf91c6a070d319db8dccc357490d429ed430d34d	refs/tags/update-5
